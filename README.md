@@ -1,6 +1,9 @@
 # Ollama.vim
 A barebones Ollama plugin for Vim9
 
+## Demo
+![code-generation-with-ollama-from-vim](./demo.gif)
+
 ## Installation
 Copy the `ollama.vim` file to `plugin/` subdirectory for your Vim config. The
 Vim config directory is generally, `$HOME/.config/vim` so you need to copy the
